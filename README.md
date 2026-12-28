@@ -1,10 +1,29 @@
-A community-driven HUD modification for Grand Theft Auto: San Andreas.
+A HUD modification for Grand Theft Auto: San Andreas inspired by MGSV:TPP and MGO3 interface design language.
 
-SolitonHUD is an experimental custom HUD project that aims to bring a fresh interface and improved in-game information to GTA: San Andreas.
+SolitonHUD is an experimental custom HUD project that aims to bring the feeling and design language of Metal Gear Solid V The Phantom Pain and Metal Gear Online 3 interface and improved in-game information to GTA: San Andreas.
 
 This project is open to collaborators, developers, testers, and enthusiasts who want to help improve it.
 
+This project is LLM assisted and works best with Pedrowav Immersive Weapon Pack. 
+
 Whether you want to fix bugs, polish the interface, improve compatibility with different computers, or contribute new ideas, your help is welcome!
+
+
+Screenshots
+
+Weapon Selection HUD
+
+<img width="1366" height="720" alt="Screenshot 2026-12-28 224814" src="https://github.com/user-attachments/assets/e02baefb-0997-4030-b2ea-0c3ab8f3b0d3" />
+
+
+Driving HUD
+
+<img width="1366" height="720" alt="Screenshot 2026-12-28 204810" src="https://github.com/user-attachments/assets/01013081-1848-4e5c-9a15-962cefa36b99" />
+
+
+On-foot HUD
+
+<img width="1366" height="720" alt="Screenshot 2026-12-28 224848" src="https://github.com/user-attachments/assets/b91d2fee-d339-43f0-b068-f89a43e643ed" />
 
 
 Features
