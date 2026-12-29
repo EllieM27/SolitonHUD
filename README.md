@@ -13,6 +13,10 @@ This project is LLM assisted and works best with Pedrowav Immersive Weapon Pack.
 Whether you want to fix bugs, polish the interface, improve compatibility with different computers, or contribute new ideas, your help is welcome!
 
 
+Installation
+To install the mod, just extract the mod to your modloader folder, thats it. no extra files needed.
+
+
 Screenshots
 
 Weapon Selection HUD
